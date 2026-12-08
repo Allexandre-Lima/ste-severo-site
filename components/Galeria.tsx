@@ -14,7 +14,7 @@ export default function Galeria() {
 
   return (
     <>
-      <div role="group" aria-label="filtrar por categoria" className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 md:mx-0 md:flex-wrap md:px-0">
+      <div role="group" aria-label="filtrar por categoria" className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
         {opcoes.map((c) => (
           <button key={c.id} type="button" onClick={() => setFiltro(c.id)} aria-pressed={filtro === c.id}
             className="press min-h-11 shrink-0 border border-line px-4 text-sm tracking-wide text-graphite aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper">

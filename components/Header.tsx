@@ -38,7 +38,7 @@ export default function Header() {
           {open ? "fechar" : "menu"}
         </button>
       </div>
-      <div id="menu-movel" data-open={open} className="menu-sheet border-t border-line bg-paper lg:hidden" hidden={!open}>
+      <div id="menu-movel" data-open={open} className="menu-sheet h-[calc(100svh-4.5rem)] overflow-y-auto border-t border-line bg-paper lg:hidden" hidden={!open}>
         <nav aria-label="menu" className="flex flex-col px-5 py-4">
           <Link href="/" className="border-b border-line py-4 font-serif text-2xl font-light tracking-[0.08em] uppercase">início</Link>
           {links.map((l) => (
