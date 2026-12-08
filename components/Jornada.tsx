@@ -80,20 +80,22 @@ export default function Jornada() {
             ))}
           </div>
 
-          <div className="relative mx-auto h-full max-h-[80svh] min-h-0 aspect-[800/2136] md:h-[82svh]">
+          <div className="relative mx-auto h-full w-full max-w-md min-h-0 overflow-hidden md:h-[82svh] md:w-[min(46vw,640px)] md:max-w-none">
             <div data-papel className="absolute inset-0 bg-[#ece8e1]" />
-            <Image data-pele-pb src="/img/pele.webp" alt="" fill sizes="40vh" className="object-cover opacity-0 grayscale" />
-            <Image data-pele-cor src="/img/pele.webp" alt="Tatuagem floral fineline ao longo da coluna" fill sizes="40vh" className="object-cover opacity-0" />
-            <Image data-desenho src="/img/desenho.png" alt="" fill sizes="40vh" className="object-cover" />
-            <Image data-stencil src="/img/stencil.png" alt="" fill sizes="40vh" className="object-cover opacity-0" />
-            <p data-assinatura className="absolute -bottom-2 left-1/2 -translate-x-1/2 translate-y-full font-script text-3xl whitespace-nowrap">Ste</p>
-          </div>
-        </div>
+            <div className="absolute inset-y-5 left-1/2 aspect-[800/2136] -translate-x-1/2 md:inset-y-8">
+              <Image data-pele-pb src="/img/pele.webp" alt="" fill sizes="30vh" className="object-cover opacity-0 grayscale" />
+              <Image data-pele-cor src="/img/pele.webp" alt="Tatuagem floral fineline ao longo da coluna" fill sizes="30vh" className="object-cover opacity-0" />
+              <Image data-desenho src="/img/desenho.png" alt="" fill sizes="30vh" className="object-cover" />
+              <Image data-stencil src="/img/stencil.png" alt="" fill sizes="30vh" className="object-cover opacity-0" />
+            </div>
+            <p data-assinatura className="absolute right-5 bottom-3 font-script text-3xl whitespace-nowrap md:right-8 md:bottom-6 md:text-4xl">Ste</p>
 
-        <div data-sessao className="absolute inset-0 z-10 bg-night">
-          <Image src="/img/sessao.webp" alt="A Ste tatuando uma cliente no estúdio" fill sizes="100vw" className="object-cover opacity-80 grayscale" />
-          <div data-agulha className="absolute right-5 bottom-28 w-36 overflow-hidden md:right-16 md:bottom-16 md:w-64">
-            <Image src="/img/agulha.webp" alt="Detalhe da agulha desenhando uma folha" width={1200} height={2130} sizes="256px" className="h-auto w-full grayscale" />
+            <div data-sessao className="absolute inset-0 z-10 overflow-hidden bg-night">
+              <Image src="/img/sessao.webp" alt="A Ste tatuando uma cliente no estúdio" fill sizes="(min-width: 768px) 640px, 100vw" className="object-cover object-[50%_35%] grayscale" />
+              <div data-agulha className="absolute right-3 bottom-3 w-24 overflow-hidden border border-paper/60 md:right-5 md:bottom-5 md:w-36">
+                <Image src="/img/agulha.webp" alt="Detalhe da agulha desenhando uma folha" width={1200} height={2130} sizes="144px" className="h-auto w-full grayscale" />
+              </div>
+            </div>
           </div>
         </div>
       </div>
