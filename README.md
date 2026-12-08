@@ -1,27 +1,32 @@
-# Site Ste Severo — protótipo da narrativa "o fio da ideia à pele"
+# Ste Severo · prévia do site
 
-Este protótipo cobre a **abertura** e os **capítulos 02 a 04** (o desenho, a sessão, a pele).
+Next.js 16.5 + Tailwind 4 + GSAP. Publicado na Vercel a cada push na `main`.
 
-## Como rodar
-
-Precisa do Node.js 20 ou mais novo.
+## Rodar no computador
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abra http://localhost:3000 e role a página devagar.
+Abra http://localhost:3000.
 
-## Onde está cada coisa
+## Páginas
 
-- `components/Abertura.tsx` — capítulo 0: o ramo se desenha e o título entra (timeline GSAP, roda uma vez; na segunda visita é mais curta).
-- `components/Fio.tsx` — o fio que liga a abertura à jornada, desenhado pela rolagem.
-- `components/Jornada.tsx` — capítulos 02 a 04 numa cena fixa controlada pela rolagem (ScrollTrigger com pin e scrub).
-- `components/gsap.ts` — registro dos plugins e das curvas do Emil (`steOut`, `steInOut`).
-- `app/globals.css` — tokens de cor, fontes e curvas.
-- `public/img/` — imagens provisórias do Instagram. `desenho.png` e `stencil.png` foram extraídos da própria foto final da tatuagem.
+| Rota | O que é |
+| --- | --- |
+| `/` | A história em capítulos: abertura, a ideia, o desenho, a sessão, a pele, outras histórias, depoimentos e o convite |
+| `/trabalhos` | Portfólio com filtro por categoria (`?c=minis` abre já filtrado) |
+| `/trabalhos/[slug]` | Um trabalho, com "quero algo assim" |
+| `/disponiveis` | Flashes: o traço no papel e, ao tocar, na pele |
+| `/sobre` | Sobre a Ste e o manifesto "cool girls only" |
+| `/primeira-tattoo` | Dúvidas em acordeão |
+| `/orcamento` | Formulário em 5 etapas que abre o WhatsApp com a mensagem pronta |
 
-## Movimento reduzido
+## O que ainda é provisório
 
-Com "reduzir movimento" ligado no sistema, a abertura aparece sem animação e a jornada vira uma sequência simples de textos e a foto final.
+- Fotos: vêm do Instagram. Trocar pelos originais em `public/img/trabalhos`.
+- Textos de significado, depoimentos, "sobre" e valores das dúvidas: exemplos, marcados no código. A versão final vem da Ste.
+- Flashes: traços tirados de trabalhos já feitos. Trocar pelos flashes reais.
+- WhatsApp: sem número (`WHATSAPP` em `lib/trabalhos.ts`); hoje o link abre para escolher o contato.
+- Endereço do estúdio: a confirmar (rodapé e dados de busca em `app/layout.tsx`).

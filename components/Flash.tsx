@@ -20,8 +20,8 @@ export default function Flash({ f }: { f: FlashItem }) {
         </span>
         <span className="absolute bottom-3 left-3 bg-paper/90 px-2 py-1 text-[11px] tracking-[0.16em] uppercase">{pele ? "na pele" : "no papel"}</span>
       </button>
-      <div className="mt-4 flex items-baseline justify-between gap-3">
-        <h2 className="font-serif text-xl font-light tracking-[0.05em] uppercase">{f.nome}</h2>
+      <div className="mt-4 flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3">
+        <h2 className="min-w-0 font-serif text-xl font-light tracking-[0.05em] uppercase">{f.nome}</h2>
         <span className={`text-[11px] tracking-[0.16em] uppercase ${livre ? "text-ink" : "text-graphite line-through"}`}>{f.status}</span>
       </div>
       <p className="mt-1 text-sm text-graphite">{f.tamanho}</p>

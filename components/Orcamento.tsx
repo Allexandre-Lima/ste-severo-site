@@ -86,7 +86,7 @@ export default function Orcamento() {
     { t: "Qual é a sua ideia?", s: "Conta do seu jeito: o que você imagina e o que ela significa pra você.", c: (
       <textarea value={d.ideia} onChange={(e) => setD({ ...d, ideia: e.target.value })} rows={5} autoFocus
         placeholder="ex.: um raminho de lavanda, que lembra a casa da minha avó"
-        className="w-full resize-none border border-line bg-transparent p-4 text-base leading-relaxed font-light placeholder:text-graphite/60 focus:border-ink focus:outline-none" />
+        className="w-full resize-none border border-line bg-transparent p-4 text-base leading-relaxed font-light placeholder:text-graphite/60 focus:border-ink focus:outline-none focus-visible:outline-none" />
     ) },
     { t: "Em que lugar do corpo?", s: "Se ainda não sabe, escolha “outra” e a gente decide junto.", c: chips("regiao", regioes) },
     { t: "De que tamanho, mais ou menos?", s: "Só para eu ter uma ideia. O tamanho final a gente ajusta no desenho.", c: chips("tamanho", tamanhos) },
@@ -98,7 +98,7 @@ export default function Orcamento() {
     ) },
     { t: "Como você se chama?", s: "É assim que eu vou te responder.", c: (
       <input value={d.nome} onChange={(e) => setD({ ...d, nome: e.target.value })} autoComplete="given-name" autoFocus placeholder="seu nome"
-        className="min-h-14 w-full border-b border-line bg-transparent font-serif text-3xl font-light placeholder:text-graphite/50 focus:border-ink focus:outline-none" />
+        className="min-h-14 w-full border-b border-line bg-transparent font-serif text-3xl font-light placeholder:text-graphite/50 focus:border-ink focus:outline-none focus-visible:outline-none" />
     ) },
   ];
 
