@@ -87,8 +87,8 @@ export default function Jornada() {
               <Image data-pele-cor src="/img/pele.webp" alt="Tatuagem floral fineline ao longo da coluna" fill sizes="30vh" className="object-cover opacity-0" />
               <Image data-desenho src="/img/desenho.png" alt="" fill sizes="30vh" className="object-cover" />
               <Image data-stencil src="/img/stencil.png" alt="" fill sizes="30vh" className="object-cover opacity-0" />
+              <p data-assinatura className="absolute bottom-0 left-full ml-3 font-script text-3xl whitespace-nowrap md:ml-5 md:text-4xl">Ste</p>
             </div>
-            <p data-assinatura className="absolute right-5 bottom-3 font-script text-3xl whitespace-nowrap md:right-8 md:bottom-6 md:text-4xl">Ste</p>
 
             <div data-sessao className="absolute inset-0 z-10 overflow-hidden bg-night">
               <Image src="/img/sessao.webp" alt="A Ste tatuando uma cliente no estúdio" fill sizes="(min-width: 768px) 640px, 100vw" className="object-cover object-[50%_35%] grayscale" />
