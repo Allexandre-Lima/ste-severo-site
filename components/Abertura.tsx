@@ -54,7 +54,7 @@ export default function Abertura() {
           Artes delicadas, detalhadas, arranjos refinados e rastelado suave. Cada peça nasce de uma ideia sua e termina na sua pele.
         </p>
         <div data-hero data-support className="mt-8 flex flex-wrap gap-3">
-          <a href="#fim" className="press press-dark inline-flex min-h-12 items-center bg-ink px-7 text-sm tracking-wide text-paper">quero um orçamento</a>
+          <a href="/orcamento" className="press press-dark inline-flex min-h-12 items-center bg-ink px-7 text-sm tracking-wide text-paper">quero um orçamento</a>
           <a href="#jornada" className="press press-light inline-flex min-h-12 items-center border border-ink px-7 text-sm tracking-wide">ver como nasce uma tattoo</a>
         </div>
       </div>

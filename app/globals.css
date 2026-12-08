@@ -28,3 +28,52 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
   .press-light:hover { background: var(--color-ink); color: var(--color-paper); }
 }
 :focus-visible { outline: 1px solid var(--color-ink); outline-offset: 4px; }
+
+/* Sublinhado que se desenha da esquerda para a direita, só com ponteiro fino */
+.link-line { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 220ms var(--ease-out), color 200ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  .link-line:hover { background-size: 100% 1px; color: var(--color-ink); }
+  footer .link-line:hover { color: var(--color-paper); }
+}
+
+/* Menu do celular: abre com clip-path de cima para baixo, 220ms */
+.menu-sheet:not([hidden]) { animation: sheet-in 220ms var(--ease-out); }
+@keyframes sheet-in { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* Entrada curta de itens (filtro da galeria, etapas): opacidade + blur leve, 200ms */
+.fade-in { animation: fade-in 200ms var(--ease-out) both; }
+@keyframes fade-in { from { opacity: 0; filter: blur(2px); } to { opacity: 1; filter: blur(0); } }
+
+/* Acordeão: o conteúdo é revelado por clip-path, sem animar altura */
+details[open] > .acc-body { animation: acc-in 200ms var(--ease-out); }
+@keyframes acc-in { from { clip-path: inset(0 0 100% 0); opacity: 0; } to { clip-path: inset(0 0 0 0); opacity: 1; } }
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details .acc-mark { transition: transform 200ms var(--ease-out); }
+details[open] .acc-mark { transform: rotate(45deg); }
+
+/* Etapas do orçamento: a nova entra da direita (220ms), a anterior sai para a esquerda (180ms) */
+.step-in { animation: step-in 220ms var(--ease-out) both; }
+.step-back { animation: step-back 220ms var(--ease-out) both; }
+@keyframes step-in { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+@keyframes step-back { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+
+/* Foto em P&B que ganha cor ao passar o mouse */
+@media (hover: hover) and (pointer: fine) {
+  .tone img { transition: filter 400ms ease, transform 600ms var(--ease-out); }
+  .tone:hover img { filter: grayscale(0); transform: scale(1.02); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-sheet:not([hidden]), .fade-in, details[open] > .acc-body, .step-in, .step-back { animation-duration: 1ms; }
+}
+
+/* Flash: o papel vira pele (crossfade de 300ms), o traço fica por cima em multiply */
+.flash-pele { background: radial-gradient(120% 90% at 40% 30%, #e2c3ac 0%, #d4ae94 55%, #c49c80 100%); opacity: 0; transition: opacity 300ms ease; }
+.flash-traco { transition: opacity 300ms ease, transform 400ms var(--ease-out); }
+.flash[data-pele="true"] .flash-pele { opacity: 1; }
+.flash[data-pele="true"] .flash-traco { mix-blend-mode: multiply; opacity: 0.85; transform: scale(0.94) rotate(-4deg); }
+@media (hover: hover) and (pointer: fine) {
+  .flash:hover .flash-pele { opacity: 1; }
+  .flash:hover .flash-traco { mix-blend-mode: multiply; opacity: 0.85; transform: scale(0.94) rotate(-4deg); }
+}
