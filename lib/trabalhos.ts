@@ -71,7 +71,7 @@ export const trabalhos: Trabalho[] = [
   t("259", "animais", 1080, 1350, "Onça e lua", "animais", "antebraço", "Força e noite no mesmo desenho.", "onca-e-lua"),
 ];
 
-export const destaques = ["familia", "nossa-senhora", "primeira-tattoo-coluna", "floral-da-ana", "leaozinho", "peonia-nas-costas"];
+export const destaques = ["familia", "nossa-senhora", "primeira-tattoo-coluna", "floral-da-ana", "mae", "peonia-nas-costas"];
 
 export const porSlug = (slug: string) => trabalhos.find((x) => x.slug === slug);
 

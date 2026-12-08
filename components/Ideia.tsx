@@ -39,7 +39,7 @@ export default function Ideia() {
           <blockquote key={i} data-frase className={`max-w-3xl ${i % 2 ? "self-end text-right" : ""}`}>
             <p className="font-serif text-[clamp(1.9rem,4.6vw,3.6rem)] leading-[1.1] font-light">
               <span data-words>“{f.antes}</span>{" "}
-              <span data-chave className="relative inline-block font-script text-[1.25em] leading-none whitespace-nowrap">
+              <span data-chave className="relative ml-[0.2em] inline-block font-script text-[1.25em] leading-none whitespace-nowrap">
                 {f.chave}”
                 <svg aria-hidden="true" viewBox="0 0 200 16" preserveAspectRatio="none" className="absolute -bottom-2 left-0 h-3 w-full" fill="none" stroke="#141414" strokeWidth="1" strokeLinecap="round">
                   <path data-sublinha d="M2 10 C 50 4, 110 14, 198 6" />
